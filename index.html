@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>WilDash brand</title>
+<meta name="claude:search" content="Interactive brand guidelines for the WilDash delivery app. The page opens on the logo and zooms into its W as you scroll, then explains the letters, sizes, do's and don'ts with reasons, colours with codes, and patterns made from the logo's curves. Separate pages hold animated category illustrations and a phone prototype. Deep green and bright lime. Also called a brand book or style guide.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="app.css"></head><body>
+<header id="top"><a id="home" href="#logo" aria-label="WilDash, start of the guide"></a>
+<nav aria-label="Sections"><a href="#logo">Logo</a><a href="#rules">Rules</a><a href="#colour">Colour</a><a href="#pattern">Pattern</a><a href="#illustrations">Illustrations</a><a href="#prototype">Prototype</a></nav></header>
+<main>
+<div class="view" id="guide">
+ <section id="logo"><div id="zoom"><div id="pin"><h1 class="sr">WilDash brand guidelines</h1><svg id="stage" role="img" aria-label="WilDash logo"></svg><p id="hint">Touch the letters, then scroll into the W</p></div></div></section>
+ <section class="band lime" id="anatomy"><h2>One stroke, seven letters</h2><p class="lead">The right-hand stroke of the W sets the slant, the curve and the weight for everything else. Select a detail to see where it lives in the logo.</p>
+  <div id="ana"><div id="anaart"></div><div id="anapick" role="group" aria-label="Logo details"></div></div></section>
+ <section class="band" id="sizes"><h2>Let the size choose the logo</h2><p class="lead">Drag the handle. Below 64 pixels wide the seven letters start to close up, so the W takes over.</p>
+  <div id="try"><div id="tryart"></div><label for="size"><b id="sizename"></b> <output id="sizeout"></output></label><input id="size" type="range" min="16" max="900" value="520"></div>
+  <div id="versions"></div></section>
+ <section class="band forest" id="rules"><h2>Do’s and don’ts</h2><p class="lead">Each rule protects something that makes the logo easy to recognise.</p><div class="rules" id="r-logo"></div></section>
+ <section id="colour"><div class="band"><h2>Forest and lime do the work</h2><p class="lead">Each block is about as large as that colour’s share of a design. Select a code to copy it.</p></div>
+  <div id="palette"></div>
+  <div class="band"><h2>Which logo on which background</h2><p class="lead">Select any pair. The crossed ones are too close in brightness to read.</p><div id="pairs"><div id="pairart"><div></div><p aria-live="polite"></p></div><div id="matrix"></div></div></div></section>
+ <section id="pattern"><div id="pat"><div id="patart"></div></div>
+  <div class="band"><h2>Six patterns, the same curves</h2><p class="lead">Every pattern uses the W’s stroke at a large scale and always runs off the edges.</p>
+   <div id="pats"></div>
+   <div class="row"><div class="seg" id="pcol" role="group" aria-label="Pattern colours"></div><div class="seg" id="fmt" role="group" aria-label="Format"></div><label class="check"><input type="checkbox" id="patlogo" checked>Show the logo</label><button class="btn" id="copypat">Copy SVG</button></div>
+   <h3>Using the patterns</h3><div class="rules" id="r-pat"></div></div></section>
+ <section id="next"><a href="#illustrations"><span id="n1"></span><b>Illustrations</b><small>Five pictures and how they move</small></a><a href="#prototype"><span id="n2"></span><b>Prototype</b><small>Open the app from its icon</small></a></section>
+</div>
+<div class="view" id="v-illustrations" hidden>
+ <div class="band"><div class="row head"><h1>Illustrations</h1><button class="btn" id="playall">Play all</button><div class="seg" id="speed" role="group" aria-label="Speed"></div></div><div id="ills"></div></div>
+ <div class="band forest"><h2>In the app</h2><p class="lead">The same drawings on white circles, at 96, 64 and 44 pixels.</p><div id="bubbles"></div><h3>Using the illustrations</h3><div class="rules" id="r-ill"></div></div>
+</div>
+<div class="view" id="v-prototype" hidden><div id="proto"><div id="tips"><h1>Prototype</h1><p>Tap WilDash on the phone’s home screen. The icon grows into the splash screen, then the logo moves up into the app.</p><ul><li>Pull the home screen down to refresh</li><li>Scroll and watch the header fold</li><li>Tap each category picture</li><li>Like something, or add an offer to the basket</li></ul><button class="btn" id="again">Back to the app icon</button></div><div id="frame"></div></div></div>
+</main><div id="toast" role="status"></div>
+<script src="data.js"></script><script src="anims.js"></script><script src="app.js"></script></body></html>
